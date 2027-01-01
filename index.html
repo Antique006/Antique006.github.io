@@ -2,372 +2,599 @@
 <html lang="fr">
     <head>
         <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width,initial-scale=1" />
-        <link rel="stylesheet" href="css/main.css">
-        <title>CHOCRAUX Corentin • Développeur</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Corentin Chocraux • Développeur Junior</title>
+        <meta name="description" content="Portfolio et CV en ligne de Corentin Chocraux, étudiant en BUT Informatique et développeur junior basé à Lille (ou à distance). Projets Java, JavaFX, Web, JavaScript, Node.js, API REST et bases de données." />
+        <meta property="og:title" content="Corentin Chocraux • Développeur Junior" />
+        <meta property="og:description" content="Découvrez mon parcours, mes compétences et mes projets de développement logiciel et web." />
+        <meta property="og:type" content="website" />
+        <meta name="theme-color" content="#060b14" />
+        <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%2338bdf8'/%3E%3Cstop offset='100%25' stop-color='%236366f1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Inter,Arial,sans-serif' font-weight='800' font-size='26' fill='%23060b14'%3ECC%3C/text%3E%3C/svg%3E" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+        <link rel="stylesheet" href="css/main.css" />
     </head>
 
     <body>
-        <div class="page">
-            <aside class="sidebar" aria-label="Navigation">
-                <a class="avatar" href="#">
-                    <img src="images/imageProfil.jpg" alt="Avatar">
-                </a>
+        <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
 
-                <div class="name">
-                    <h1>CHOCRAUX Corentin</h1>
-                    <p style="font-weight: bold;">Développeur • Lille / à distance</p>
-                    <p style="padding-top: 9px;">📬 <strong>Email :</strong> corentin.choc@gmail.com</p>
-                    <p style="padding-top: 9px;">📞 <strong>Portable :</strong> 06 66 59 15 45</p>
-                    <p style="padding-top: 9px;"><img src="https://img.icons8.com/?size=100&id=2mIgusGquJFz&format=png&color=000000" width="16px" height="16px"> <strong>Discord :</strong> antique06</p>
+        <!-- Navigation mobile compacte -->
+        <header class="mobile-header" aria-label="Navigation mobile">
+            <a class="mobile-brand" href="#a-propos">
+                <img src="images/imageProfil.jpg" alt="" class="mobile-avatar" />
+                <span>Corentin Chocraux</span>
+            </a>
+            <nav class="mobile-nav" aria-label="Sections sur mobile">
+                <a href="#a-propos" data-nav="a-propos">À propos</a>
+                <a href="#parcours" data-nav="parcours">Parcours</a>
+                <a href="#competences" data-nav="competences">Compétences</a>
+                <a href="#travaux" data-nav="travaux">Projets</a>
+                <a href="#contact" data-nav="contact">Contact</a>
+            </nav>
+        </header>
+
+        <div class="ambient-bg" aria-hidden="true">
+            <div class="ambient-orb orb-1"></div>
+            <div class="ambient-orb orb-2"></div>
+            <div class="grid-overlay"></div>
+        </div>
+
+        <div class="page">
+            <!-- Barre latérale sticky desktop -->
+            <aside class="sidebar" aria-label="Profil et navigation">
+                <div class="profile-card">
+                    <a class="avatar" href="#a-propos" aria-label="Revenir en haut de la page">
+                        <img src="images/imageProfil.jpg" alt="Portrait de Corentin Chocraux" />
+                    </a>
+
+                    <div class="identity">
+                        <h1>CHOCRAUX Corentin</h1>
+                        <p class="role">Développeur Junior</p>
+                        <p class="location">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            Lille / à distance
+                        </p>
+                    </div>
+
+                    <div class="sidebar-contact" aria-label="Coordonnées rapides">
+                        <button type="button" class="sidebar-contact-item copy-trigger" data-copy="corentin.choc@gmail.com" data-label="Email copié">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                            </svg>
+                            <span>corentin.choc@gmail.com</span>
+                        </button>
+                        <a class="sidebar-contact-item" href="tel:+33666591545">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                            <span>06 66 59 15 45</span>
+                        </a>
+                        <button type="button" class="sidebar-contact-item copy-trigger" data-copy="antique06" data-label="Pseudo Discord copié">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+                            </svg>
+                            <span>antique06</span>
+                        </button>
+                        <a class="sidebar-contact-item" href="https://github.com/Antique06" target="_blank" rel="noopener noreferrer">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+                            </svg>
+                            <span>github.com/Antique06</span>
+                        </a>
+                    </div>
                 </div>
 
-                <nav class="nav" aria-label="Sections">
-                    <a href="#a-propos">À propos</a>
-                    <a href="#parcours">Parcours</a>
-                    <a href="#competences">Compétences</a>
-                    <a href="#travaux">Travaux</a>
-                    <a href="#contact">Contact</a>
+                <nav class="nav" aria-label="Sections principales">
+                    <a href="#a-propos" data-nav="a-propos" class="active">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="12" cy="8" r="5"></circle>
+                            <path d="M20 21a8 8 0 0 0-16 0"></path>
+                        </svg>
+                        <span>À propos</span>
+                    </a>
+                    <a href="#parcours" data-nav="parcours">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                            <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                        </svg>
+                        <span>Parcours</span>
+                    </a>
+                    <a href="#competences" data-nav="competences">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polyline points="16 18 22 12 16 6"></polyline>
+                            <polyline points="8 6 2 12 8 18"></polyline>
+                        </svg>
+                        <span>Compétences</span>
+                    </a>
+                    <a href="#travaux" data-nav="travaux">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect width="7" height="7" x="3" y="3" rx="1"></rect>
+                            <rect width="7" height="7" x="14" y="3" rx="1"></rect>
+                            <rect width="7" height="7" x="14" y="14" rx="1"></rect>
+                            <rect width="7" height="7" x="3" y="14" rx="1"></rect>
+                        </svg>
+                        <span>Projets</span>
+                    </a>
+                    <a href="#contact" data-nav="contact">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                        </svg>
+                        <span>Contact</span>
+                    </a>
                 </nav>
+
+                <a class="sidebar-cv-btn" href="https://drive.google.com/file/d/1hFmcAXdnyfZaTOOTJbugLpVO9QWDTTd_/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="7 10 12 15 17 10"></polyline>
+                        <line x1="12" x2="12" y1="15" y2="3"></line>
+                    </svg>
+                    <span>Télécharger le CV</span>
+                </a>
             </aside>
 
-            <main>
-                <section class="perso" id="a-propos">
-                    <div class="perso-gauche">
-                        <div class="title">Développeur Junior Passionné</div>
-                        <div class="subtitle">Java, le développement web (HTML, CSS, JavaScript) et d'autres technologies selon les besoins du projet. Mon approche combine rigueur technique et attention aux détails pour livrer des applications performantes et maintenables. J'aime relever des défis complexes et collaborer avec des équipes pour transformer des idées en produits utiles.</div>
+            <!-- Contenu principal -->
+            <main id="contenu-principal">
+                <!-- Hero / À propos -->
+                <section class="hero" id="a-propos">
+                    <div class="hero-content">
+                        <div class="hero-badge">
+                            <span class="badge-dot" aria-hidden="true"></span>
+                            Étudiant en BUT Informatique • Lille
+                        </div>
+                        <h2 class="hero-title">
+                            Développeur Junior <span class="text-gradient">Passionné</span>
+                        </h2>
+                        <p class="hero-subtitle">
+                            Java, développement web (HTML, CSS, JavaScript), API REST et d'autres technologies selon les besoins du projet. Mon approche combine rigueur technique et attention aux détails pour livrer des applications performantes et maintenables. J'aime relever des défis complexes et collaborer en équipe pour transformer des idées en produits utiles.
+                        </p>
+
+                        <div class="hero-actions">
+                            <a class="btn-primary" href="https://drive.google.com/file/d/1hFmcAXdnyfZaTOOTJbugLpVO9QWDTTd_/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                    <polyline points="7 10 12 15 17 10"></polyline>
+                                    <line x1="12" x2="12" y1="15" y2="3"></line>
+                                </svg>
+                                <span>Télécharger mon CV (PDF)</span>
+                            </a>
+                            <a class="btn-secondary" href="#travaux">
+                                <span>Voir mes projets</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <line x1="5" x2="19" y1="12" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </a>
+                            <a class="btn-ghost" href="https://github.com/Antique06" target="_blank" rel="noopener noreferrer" aria-label="Profil GitHub de Corentin Chocraux">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+                                </svg>
+                                <span>GitHub</span>
+                            </a>
+                        </div>
                     </div>
 
-                    <div class="perso-visual" aria-hidden="true">
-                        <button class="downloadCV" onclick="telechargerCV()">Télécharger mon CV en version PDF</button>
-                    </div>
-                </section>
-
-                <section id="parcours" style="margin-top:18px">
-                    <h2>Parcours</h2>
-                    <div class="css_Articles">
-                        <article class="css_Article">
-                            <div class="thumb"><img src="images/proges-plus.png" alt="" style="width:100%;height:100%;object-fit:cover"></div>
-                            <h3>Stage - Proges Plus</h3>
-                            <p>Mai - Juin 2026</p>
-                            <p>Durée : 2 mois</p>
-                        </article>
-
-                        <article class="css_Article">
-                            <div class="thumb"><img src="images/BUTinfo.jpg" alt="" style="width:100%;height:100%;object-fit:cover"></div>
-                            <h3>BUT Informatique</h3>
-                            <p>BUT1 - 36ème sur 130</p>
-                            <p>BUT2 - en cours</p>
-                        </article>
-                        
-                        <article class="css_Article">
-                            <div class="thumb"><img src="images/LyceeRaymondQueneau.jpg" alt="" style="width:100%;height:100%;object-fit:cover"></div>
-                            <h3>Baccalauréat Général</h3>
-                            <p>Spécialité Mathématiques</p>
-                            <p>Spécialité Numérique et Sciences Informatiques</p>
-                            <p>Option Mathématiques Expertes</p>
-                            <p>Mention Bien</p>
-                        </article>
-                    </div>
-                </section>
-
-                <section id="competences" style="margin-top:18px">
-                    <h2>Compétences</h2>
-                    <div class="css_Articles">
-                        <article class="css_Article">
-                            <div class="thumb"><img src="images/Java.jpg" alt="" style="width:100%;height:100%;object-fit:cover"></div>
-                            <h3>Développement en Java</h3>
-                            <p style="margin-bottom: 10px;">Projets Liés</p>
-                            <button class="btn" onclick="scrollToSection('projet1')">Jeu ludo-pédagogique</button>
-                            <button class="btn" onclick="scrollToSection('projet5')">Exploration algorithmique</button>
-                            <button class="btn" onclick="scrollToSection('projet8')">Jeu basé sur la découverte de la méthode Agile</button>
-                            <button class="btn" onclick="scrollToSection('projet9')">Jeu de parcours et de création de labyrinthe</button>
-                        </article>
-
-                        <article class="css_Article">
-                            <div class="thumb"><img src="images/HTML_CSS.webp" alt="" style="width:100%;height:100%;object-fit:cover"></div>
-                            <h3>Développement en HTML/CSS</h3>
-                            <p style="margin-bottom: 10px;">Projets Liés</p>
-                            <button class="btn" onclick="scrollToSection('projet4')">Plateforme de covoiturage en ligne</button>
-                        </article>
-
-                        <article class="css_Article">
-                            <div class="thumb"><img src="images/Agile.jpg" alt="" style="width:100%;height:100%;object-fit:cover"></div>
-                            <h3>Connaissance de la méthode de travail Agile</h3>
-                            <p style="margin-bottom: 10px;">Projets Liés</p>
-                            <button class="btn" onclick="scrollToSection('projet8')">Jeu basé sur la découverte de la méthode Agile</button>
-                        </article>
-
-                        <article class="css_Article">
-                            <div class="thumb"><img src="images/reseau.jpg" alt="" style="width:100%;height:100%;object-fit:cover"></div>
-                            <h3>Réseaux, installations et configurations de machines</h3>
-                            <p style="margin-bottom: 10px;">Projets Liés</p>
-                            <button class="btn" onclick="scrollToSection('projet2')">Installation d'une machine virtuelle</button>
-                        </article>
-
-                        <article class="css_Article">
-                            <div class="thumb"><img src="images/imageBDD.png" alt="" style="width:100%;height:100%;object-fit:cover"></div>
-                            <h3>Bases de données PostgreSQL et Access</h3>
-                            <p style="margin-bottom: 10px;">Projets Liés</p>
-                            <button class="btn" onclick="scrollToSection('projet3')">Introduction aux bases de données</button>
-                            <button class="btn" onclick="scrollToSection('projet5')">Exploration algorithmique</button>
-                        </article>
-
-                        <article class="css_Article">
-                            <div class="thumb"><img src="images/javascript-typescript.png" alt="" style="width:100%;height:100%;object-fit:cover"></div>
-                            <h3>Développement en JavaScript / TypeScript</h3>
-                            <p style="margin-bottom: 10px;">Projets Liés</p>
-                            <button class="btn" onclick="scrollToSection('projet10')">Revolver Reaper</button>
-                        </article>
-
-                        <article class="css_Article">
-                            <div class="thumb"><img src="images/Uniface.png" alt="" style="width:100%;height:100%;object-fit:cover"></div>
-                            <h3>Base de Uniface</h3>
-                            <p style="margin-bottom: 10px;">Stage</p>
-                            <button class="btn" onclick="scrollToSection('projet10')">Proges Plus</button>
-                        </article>
+                    <div class="hero-stats" aria-label="Repères clés">
+                        <div class="stat-card">
+                            <span class="stat-value">11</span>
+                            <span class="stat-label">Projets réalisés</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-value">36<sup>e</sup> / 130</span>
+                            <span class="stat-label">Classement BUT 1</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-value">2 mois</span>
+                            <span class="stat-label">Stage Proges Plus</span>
+                        </div>
                     </div>
                 </section>
 
-                <section id="travaux" style="margin-top:18px">
-                    <h2 style="font-size:20px;margin-bottom:12px">Projets récents</h2>
-                    <div class="css_Articles">
-                        <article id="projet11" class="css_Article projet" data-details="<strong>Compétences techniques et savoir-faire</strong><ul><li>Conception d'API REST</li><li>Architecture client-serveur</li><li>Gestion des requêtes HTTP et des ressources</li><li>Documentation de projet</li><li>Utilisation de GitLab et de Git</li></ul><strong>Mes points forts</strong><ul><li>Création d'un projet SAÉ dédié aux API REST</li><li>Organisation et structuration du code</li><li>Rédaction de documentation claire</li><li>Intégration d'outils de collaboration GitLab</li></ul><strong>Mes difficultés dans la mise en œuvre du projet</strong><ul><li>Choix des conventions REST et des endpoints</li><li>Gestion des données et des états</li><li>Test des routes et des comportements API</li><li>Rédaction du README pour un projet d'équipe</li></ul><strong>Mes points à améliorer</strong><ul><li>Ajouter une interface front-end pour tester l'API</li><li>Mettre en place l'authentification et la sécurité</li><li>Améliorer les tests automatisés</li><li>Documenter plus finement chaque endpoint</li></ul><strong>Conclusion</strong><p>Projet SAÉ REST fonctionnel, organisé autour d'une API et d'une bonne gestion de projet sur GitLab. Il montre une capacité à structurer et documenter un projet backend tout en respectant les bonnes pratiques REST.</p><p><strong>Lien GITHUB</strong><a href='https://github.com/Antique06/SAE_REST'>https://github.com/Antique06/SAE_REST</a></p>">
-                            <div class="thumb"><img src="images/rest.png" alt="" style="width:100%;height:100%;object-fit:cover"></div>
-                            <h3>SAE REST</h3>
-                            <p>
-                                Projet d'une API REST développé dans le cadre d'une SAÉ,
-                                avec une structure GitLab et une documentation dédiée.
-                            </p>
-                            <button class="btn btn-more" onclick="openModal('projet11',
-                                                                   'SAE REST',
-                                                                   'images/rest.png',
-                                                                   'SAE REST est un projet consacré à la conception d\'une API REST et à l\'organisation d\'un projet sur GitLab. Le projet met en œuvre la structuration d\'endpoints, la gestion des requêtes HTTP, et la documentation des ressources. Il est orienté vers la création d\'un backend REST clair et maintenable.', document.getElementById('projet11').dataset.details)">
-                                                                   En savoir plus
-                            </button>
+                <!-- Parcours -->
+                <section id="parcours" class="section reveal">
+                    <div class="section-header">
+                        <span class="section-kicker">01 — Expérience &amp; Formation</span>
+                        <h2>Parcours</h2>
+                    </div>
+
+                    <div class="timeline">
+                        <article id="parcours-proges" class="timeline-item">
+                            <div class="timeline-dot" aria-hidden="true"></div>
+                            <div class="card parcours-card">
+                                <div class="parcours-media media-contain media-white">
+                                    <img src="images/proges-plus.png" alt="Logo Proges Plus" decoding="async" />
+                                </div>
+                                <div class="parcours-body">
+                                    <div class="parcours-meta">
+                                        <span class="chip chip-accent">Stage</span>
+                                        <span class="meta-date">Mai – Juin 2026 • 2 mois</span>
+                                    </div>
+                                    <h3>Stage — Proges Plus</h3>
+                                    <p>Expérience en entreprise de deux mois avec découverte et prise en main de la technologie <strong>Uniface</strong>.</p>
+                                </div>
+                            </div>
                         </article>
 
-                        <article id="projet10" class="css_Article projet" data-details="<strong>Compétences techniques et savoir-faire</strong><ul><li>JavaScript / HTML / CSS</li><li>Node.js &amp; Socket.io</li><li>Développement multijoueur en temps réel</li><li>Architecture client-serveur</li><li>Game Design et direction artistique</li></ul><strong>Mes points forts</strong><ul><li>Mise en place du système multijoueur fonctionnel</li><li>Communication client-serveur robuste via Socket.io</li><li>Direction artistique et univers far-west</li><li>Système de difficulté dynamique adaptable au score</li></ul><strong>Mes difficultés dans la mise en œuvre du projet</strong><ul><li>Configuration initiale du multijoueur avec Socket.io</li><li>Gestion des collisions et du redimensionnement d'écran</li><li>Équilibrage de la difficulté des ennemis</li></ul><strong>Mes points à améliorer</strong><ul><li>Meilleure gestion des collisions</li><li>Interface utilisateur responsive et adaptative</li><li>Modes solo et multijoueur sélectionnables</li><li>Plus de variété d'ennemis et de boss</li><li>Systèmes de bonus et améliorations supplémentaires</li><li>Plusieurs cartes de jeu</li></ul><strong>Conclusion</strong><p>Jeu multijoueur fonctionnel et attractif avec une direction artistique marquante. Le système de communication en temps réel fonctionne correctement et permet une expérience de jeu fluide. Fier de la qualité du rendu graphique et de l'expérience multijoueur.</p><p><strong>Lien GITHUB</strong><a href='https://github.com/Antique06/revolver-reaper'>https://github.com/Antique06/revolver-reaper</a></p>">
-                            <div class="thumb"><img src="images/revolver-reaper.png" alt="" style="width:100%;height:100%;object-fit:cover"></div>
-                            <h3>Revolver Reaper</h3>
-                            <p>
-                                Jeu multijoueur de type 'shoot them up' dans un univers far-west.
-                                Un jeu en 2D où l'on peut se déplacer au clavier ou à la souris,
-                                combattre des ennemis et participer avec ses amis.
-                            </p>
-                            <button class="btn btn-more" onclick="openModal('projet10',
-                                                                   'Revolver Reaper',
-                                                                   'images/revolver-reaper.png',
-                                                                   'Revolver Reaper est un jeu multijoueur de type \'shoot them up\' dans un univers far-west. C\'est un jeu en 2D où l\'on peut se déplacer avec les touches du clavier (Z, Q, S, D ou flèches directionnelles) ou avec la souris (clic droit). Le jeu propose plusieurs types d\'ennemis avec des comportements distincts : les Bandits qui se déplacent tout droit et tirent, les Billy The Kid qui essaient de s\'éloigner du joueur et tirent avec visée, et les John Henry qui se dirigent vers le joueur le plus proche et font des dégâts au corps à corps. Le jeu inclut un système de bonus (fer à cheval vert, rouge et doré), un tableau des 10 meilleurs scores, et une difficulté dynamique qui s\'adapte au score du joueur. Le jeu est complètement multijoueur en temps réel grâce à Socket.io.', document.getElementById('projet10').dataset.details)">
-                                                                   En savoir plus
-                            </button>
+                        <article id="parcours-but" class="timeline-item">
+                            <div class="timeline-dot" aria-hidden="true"></div>
+                            <div class="card parcours-card">
+                                <div class="parcours-media">
+                                    <img src="images/BUTinfo.jpg" alt="Bâtiment de l'IUT Informatique" decoding="async" />
+                                </div>
+                                <div class="parcours-body">
+                                    <div class="parcours-meta">
+                                        <span class="chip chip-indigo">Formation supérieure</span>
+                                        <span class="meta-date">En cours</span>
+                                    </div>
+                                    <h3>BUT Informatique</h3>
+                                    <ul class="clean-list">
+                                        <li><strong>BUT 1</strong> — 36<sup>e</sup> sur 130 étudiants</li>
+                                        <li><strong>BUT 2</strong> — en cours</li>
+                                    </ul>
+                                </div>
+                            </div>
                         </article>
 
-                        <article id="projet10" class="css_Article projet" data-details="<strong>Compétences techniques et savoir-faire</strong><ul><li>JavaScript / HTML / CSS</li><li>Node.js &amp; Socket.io</li><li>Développement multijoueur en temps réel</li><li>Architecture client-serveur</li><li>Game Design et direction artistique</li></ul><strong>Mes points forts</strong><ul><li>Mise en place du système multijoueur fonctionnel</li><li>Communication client-serveur robuste via Socket.io</li><li>Direction artistique et univers far-west</li><li>Système de difficulté dynamique adaptable au score</li></ul><strong>Mes difficultés dans la mise en œuvre du projet</strong><ul><li>Configuration initiale du multijoueur avec Socket.io</li><li>Gestion des collisions et du redimensionnement d'écran</li><li>Équilibrage de la difficulté des ennemis</li></ul><strong>Mes points à améliorer</strong><ul><li>Meilleure gestion des collisions</li><li>Interface utilisateur responsive et adaptative</li><li>Modes solo et multijoueur sélectionnables</li><li>Plus de variété d'ennemis et de boss</li><li>Systèmes de bonus et améliorations supplémentaires</li><li>Plusieurs cartes de jeu</li></ul><strong>Conclusion</strong><p>Jeu multijoueur fonctionnel et attractif avec une direction artistique marquante. Le système de communication en temps réel fonctionne correctement et permet une expérience de jeu fluide. Fier de la qualité du rendu graphique et de l'expérience multijoueur.</p><p><strong>Lien GITHUB</strong><a href='https://github.com/Antique06/revolver-reaper'>https://github.com/Antique06/revolver-reaper</a></p>">
-                            <div class="thumb"><img src="images/MadMaze.png" alt="" style="width:100%;height:100%;object-fit:cover"></div>
-                            <h3>Jeu de parcours et de création de labyrinthe</h3>
-                            <p>
-                                Le but de ce projet était de réaliser un jeu en JavaFX dans lequel il fallait terminer
-                                des labyrinthes. Nous sommes partis sur le thème de Mad Max d'où le nom "Mad Maze".
-                            </p>
-                            <button class="btn btn-more" onclick="openModal('projet9',
-                                                                   'Jeu de parcours et de création de labyrinthe',
-                                                                   'images/MadMaze.png',
-                                                                   'Le but de ce projet était de réaliser un jeu en JavaFX dans lequel il fallait terminer des labyrinthes. Nous sommes partis sur le thème de Mad Max d\'où le nom \'Mad Maze\'. Le projet se séparait en deux parties : une première où il fallait réaliser un labyrinthe aléatoire ainsi que les modes Libre et Progression, suivie d\'une seconde partie visant à ajouter la création de labyrinthes parfaits ainsi que de nouveaux modes bonus.', document.getElementById('projet9').dataset.details)">
-                                                                   En savoir plus
-                            </button>
-                        </article>
-
-                        <article id="projet8" class="css_Article projet" data-details="<strong>Compétences techniques et savoir-faire</strong><ul><li>Java</li><li>Méthode Agile</li><li>Scrum Master</li></ul><strong>Mes points forts</strong><ul><li>Programmation Java</li><li>Recherche de solutions / correction de bugs</li></ul><strong>Mes difficultés dans la mise en œuvre du projet</strong><ul><li>Scrum Master</li><li>Gestion du contenu par sprint</li></ul><strong>Mes points à améliorer</strong><ul><li>Meilleure organisation avant les sprints</li><li>Gestion des équipes lors du rôle de Scrum Master</li></ul><strong>Conclusion</strong><p>Projet attrayant qui a plu aux étudiants de première année lors de leur découverte.</p><p><strong>Lien GITHUB</strong><a href='https://github.com/Antique06/ProjetAgile'>https://github.com/Antique06/ProjetAgile</a></p>">
-                            <div class="thumb"><img src="images/projetAgile.png" alt="" style="width:100%;height:100%;object-fit:cover"></div>
-                            <h3>Jeu basé sur la découverte de la méthode Agile</h3>
-                            <p>
-                                L'objectif de ce projet était de réaliser un jeu en se basant sur la méthode Agile.
-                                Pour cela, nous avons été accompagnés par des experts de la méthode pour nous guider.
-                            </p>
-                                <button class="btn btn-more" onclick="openModal('projet8',
-                                                                                'Jeu basé sur la découverte de la méthode Agile',
-                                                                                'images/projetAgile.png',
-                                                                                'Ce projet s\'est déroulé en groupe de 5 personnes. L\'objectif de ce projet était de réaliser un jeu en se basant sur la méthode Agile. Pour cela, nous avons été accompagnés par des experts de la méthode pour nous guider. Les sprints duraient 1 h 30, suivis de 30 minutes de débriefing avec l\'équipe, ainsi que d\'un retour client fourni par l\'expert attitré. Il y avait également une rotation du rôle de Scrum Master mise en place durant chaque sprint, ce qui m\'a permis de découvrir ce rôle. Le jeu a été codé en Java avec une interface en mode terminal et a été réalisé en 32 heures réparties sur 4 jours. À la fin, le jeu a été testé par des étudiants de première année.', document.getElementById('projet8').dataset.details)">
-                                                                                En savoir plus
-                            </button>
-                        </article>
-
-                        <article id="projet7" class="css_Article projet" data-details="<strong>Compétences techniques et savoir-faire</strong><ul><li>Recherche et synthèse</li><li>Scénarisation et montage vidéo</li><li>Narration pédagogique</li></ul><strong>Mes points forts</strong><ul><li>Recherche et structuration</li><li>Qualité du montage</li></ul><strong>Mes difficultés dans la mise en œuvre du projet</strong><ul><li>Limiter le contenu pour la durée</li><li>Qualité de la prise audio</li></ul><strong>Mes points à améliorer</strong><ul><li>Meilleure préparation des sources audio</li><li>Tri des extraits pertinents</li></ul><strong>Conclusion</strong><p>Vidéo pédagogique et dynamique, résultat positif et formateur.</p><p><strong>Lien Video</strong><a href='https://drive.google.com/file/d/1GSqUZ42soyj3ZIIh71uPCTgs_c82XtSr/view?usp=drive_link'>https://drive.google.com/file/d/1GSqUZ42soyj3ZIIh71uPCTgs_c82XtSr/view?usp=drive_link</a></p>">
-                            <div class="thumb"><img src="images/imageVideo.png" alt="" style="width:100%;height:100%;object-fit:cover"></div>
-                            <h3>Travail en équipe (vidéo de vulgarisation scientifique sur un thème informatique)</h3>
-                            <p>
-                                L'objectif de ce projet était de réaliser une vidéo de vulgarisation sur un
-                                thème lié à l'informatique, un événement ou une personnalité marquante.
-                            </p>
-                            <button class="btn btn-more" onclick="openModal('projet7',
-                                                                   'Vulgarisation scientifique - 3D au cinéma',
-                                                                   'images/imageVideo.png',
-                                                                   'Ce projet s\'est déroulé en groupe de 2 à 4 personnes. L\'objectif était de réaliser une vidéo de vulgarisation sur un thème lié à l\'informatique, un événement ou une personnalité marquante. Avec mon partenaire, nous avons choisi de traiter les débuts de la 3D dans le jeu vidéo. Nous avons d\'abord effectué des recherches sur le sujet, puis rédigé un premier script. Ensuite, nous avons réfléchi à la manière de rendre la vidéo dynamique et concise, en respectant une durée maximale de 6 minutes. Enfin, nous avons enregistré notre voix et réalisé le montage pour produire la vidéo finale.', document.getElementById('projet7').dataset.details)">
-                                                                   En savoir plus
-                            </button>
-                        </article>
-
-                        <article id="projet6" class="css_Article projet" data-details="<strong>Compétences techniques et savoir-faire</strong><ul><li>Gestion de projet</li><li>Planification &amp; sprints</li><li>Coordination d'équipe</li></ul><strong>Mes points forts</strong><ul><li>Organisation</li><li>Respect des délais</li></ul><strong>Mes difficultés dans la mise en œuvre du projet</strong><ul><li>Coordination de plusieurs livrables</li></ul><strong>Mes points à améliorer</strong><ul><li>Documentation des décisions</li><li>Répartition claire des tâches</li></ul><strong>Conclusion</strong><p>Projet de gestion réussi ; expérience riche en coordination et en planification.</p><p><strong>Lien Google Docs</strong><a href='https://docs.google.com/document/d/1p7ydSfDCiwSJgVhtmm0p1mfEVnddS-hlA7MR35LUXnE/edit?usp=sharing'>https://docs.google.com/document/d/1p7ydSfDCiwSJgVhtmm0p1mfEVnddS-hlA7MR35LUXnE/edit?usp=sharing</a></p>">
-                            <div class="thumb"><img src="images/accueilProjet.png" alt="" style="width:100%;height:100%;object-fit:cover"></div>
-                            <h3>Gestion de projet</h3>
-                            <p>
-                                Dans ce projet, l'objectif était de simuler la création d'une entreprise.
-                            </p>
-                            <button class="btn btn-more" onclick="openModal('projet6',
-                                                                   'Gestion de projet',
-                                                                   'images/accueilProjet.png',
-                                                                   'Ce projet s\'est déroulé en groupe de quatre. L\'objectif était de simuler la création d\'une entreprise. Nous avons imaginé une entreprise nommée DealHunt, permettant aux utilisateurs de publier et consulter des bons plans. Le projet était divisé en plusieurs parties, à réaliser chaque semaine. Contrairement aux autres SAE, ce travail se faisait uniquement pendant les heures de cours dédiées, ce qui impliquait une organisation différente et un respect rigoureux du calendrier hebdomadaire.', document.getElementById('projet6').dataset.details)">
-                                                                   En savoir plus
-                            </button>
-                        </article>
-
-                        <article id="projet5" class="css_Article projet" data-details="<strong>Compétences techniques et savoir-faire</strong><ul><li>Java / POO</li><li>JavaFX &amp; FXML</li><li>Maquettage (Figma) et SceneBuilder</li></ul><strong>Mes points forts</strong><ul><li>Architecture Java</li><li>Conception d'interface</li></ul><strong>Mes difficultés dans la mise en œuvre du projet</strong><ul><li>Intégration logique / interface</li></ul><strong>Mes points à améliorer</strong><ul><li>Tests et documentation</li></ul><strong>Conclusion</strong><p>Application complète et fonctionnelle, apprentissages renforcés en Java/GUI.</p><p><strong>Lien GITHUB</strong><a href='https://github.com/Antique06/ExplorationAlgorithmique'>https://github.com/Antique06/ExplorationAlgorithmique</a></p>">
-                            <div class="thumb"><img src="images/appliJava.png" alt="" style="width:100%;height:100%;object-fit:cover"></div>
-                            <h3>Exploration algorithmique</h3>
-                            <p>
-                                Dans ce projet, nous devions réaliser une application permettant de
-                                gérer des séjours linguistiques entre plusieurs établissements.
-                            </p>
-                            <button class="btn btn-more" onclick="openModal('projet5',
-                                                                   'Exploration algorithmique',
-                                                                   'images/appliJava.png',
-                                                                   'Ce projet s\'est déroulé en trinôme. Nous devions réaliser une application permettant de gérer des séjours linguistiques entre plusieurs établissements. Pour cela, il fallait d\'abord créer les classes nécessaires au bon fonctionnement de l\'application (partie Java), puis concevoir l\'interface graphique permettant d\'utiliser ces classes et leurs fonctions (partie JavaFX). L\'interface a d\'abord été maquettée sur Figma, puis réalisée et testée via SceneBuilder, en utilisant le format FXML pour intégrer les éléments visuels à JavaFX. ', document.getElementById('projet5').dataset.details)">
-                                                                   En savoir plus
-                            </button>
-                        </article>
-
-                        <article id="projet4" class="css_Article projet" data-details="<strong>Compétences techniques et savoir-faire</strong><ul><li>HTML &amp; CSS</li><li>UX / Maquettage (QuickMockup)</li><li>Formulaires et pages de connexion</li></ul><strong>Mes points forts</strong><ul><li>Maquettage et prototypage</li><li>Développement front-end</li></ul><strong>Mes difficultés dans la mise en œuvre du projet</strong><ul><li>Gestion du visuel et cohérence graphique</li></ul><strong>Mes points à améliorer</strong><ul><li>Soigner davantage le rendu visuel</li><li>Améliorer l'accessibilité</li></ul><strong>Conclusion</strong><p>Site complet et responsive, livrable conforme au cahier des charges.</p><p><strong>Lien GITHUB</strong><a href='https://github.com/Antique06/siteSAE'>https://github.com/Antique06/siteSAE</a></p>">
-                            <div class="thumb"><img src="images/covoiturage.png" alt="" style="width:100%;height:100%;object-fit:cover"></div>
-                            <h3>Plateforme de covoiturage en ligne</h3>
-                            <p>
-                                Dans ce projet, nous devions réaliser un site web sur l'entreprise de notre
-                                choix, mettant en avant les actions d'éco-mobilité mises en place.
-                            </p>
-                            <button class="btn btn-more" onclick="openModal('projet4',
-                                                                   'Plateforme de covoiturage en ligne',
-                                                                   'images/covoiturage.png',
-                                                                   'Dans ce projet, nous devions, en binôme, réaliser un site web sur l\'entreprise de notre choix, mettant en avant les actions d\'éco-mobilité mises en place. Nous avons commencé par créer une maquette du site sur QuickMockup afin de tester différents visuels et choisir celui que nous préférions. Cette étape nous a permis d\'avoir une direction claire pour le développement du site et de savoir quelles fonctionnalités il faudrait apprendre à implémenter (liens cliquables, formulaires, etc.), notamment pour la création de formulaires d\'inscription ou de pages de connexion.', document.getElementById('projet4').dataset.details)">
-                                                                   En savoir plus
-                            </button>
-                        </article>
-
-                        <article id="projet3" class="css_Article projet" data-details="<strong>Compétences techniques et savoir-faire</strong><ul><li>Access (conception et formulaires)</li><li>SQL (requêtes d'importation et création)</li><li>Rédaction de documentation technique</li></ul><strong>Mes points forts</strong><ul><li>Organisation des données et relations</li><li>Mise en place de formulaires fonctionnels</li></ul><strong>Mes difficultés dans la mise en œuvre du projet</strong><ul><li>Accès aux outils (Access requis)</li><li>Maîtrise du SQL plus approfondie nécessaire</li></ul><strong>Mes points à améliorer</strong><ul><li>Améliorer l'ergonomie des formulaires</li><li>Optimiser les requêtes et index</li></ul><strong>Conclusion</strong><p>Base de données finalisée avec rapport ; compétences renforcées en SQL et en modélisation.</p>">
-                            <div class="thumb"><img src="images/BDD.png" alt="" style="width:100%;height:100%;object-fit:cover"></div>
-                            <h3>Introduction aux bases de données</h3>
-                            <p>
-                                Ce projet nous demandait de réaliser une base de
-                                données sur Access pour une entreprise tirée au sort.
-                            </p>
-                            <button class="btn btn-more" onclick="openModal('projet3',
-                                                                   'Introduction aux bases de données',
-                                                                   'images/BDD.png',
-                                                                   'Ce projet nous demandait, dans un premier temps, de réaliser une base de données sur Access pour une entreprise tirée au sort. Avec mon coéquipier, nous avons tiré au sort l\'entreprise \'Banque en ligne\'. Nous avons ensuite dû gérer les relations entre les différentes tables de la base. Il fallait également créer, toujours sous Access, des formulaires permettant l\'ajout, la suppression, l\'affichage ainsi que l\'accès à ces différentes fonctionnalités. Lors du second semestre, nous avons dû rédiger des requêtes SQL permettant l\'importation et la création de tables. Enfin, nous avons rédigé un rapport final sur l\'ensemble du projet.', document.getElementById('projet3').dataset.details)">
-                                                                   En savoir plus
-                            </button>
-                        </article>
-
-                        <article id="projet2" class="css_Article projet" data-details="<strong>Compétences techniques et savoir-faire</strong><ul><li>Utiliser Oracle VM VirtualBox</li><li>Installation système Linux, partitionnement et gestion du disque</li><li>Administration système et réseau de base</li></ul><strong>Mes points forts</strong><ul><li>Compréhension pratique de VirtualBox</li><li>Création et configuration d'une VM Linux</li></ul><strong>Mes difficultés dans la mise en œuvre du projet</strong><ul><li>Choix d'options d'installation incorrectes</li><li>Paramétrage de l'espace disque</li></ul><strong>Mes points à améliorer</strong><ul><li>Meilleure préparation des paramètres d'installation</li><li>Rédiger une liste de vérification d'installation</li></ul><strong>Conclusion</strong><p>Environnement Linux opérationnel et meilleure compréhension des processus d'installation et de maintenance.</p>">
-                            <div class="thumb"><img src="images/machineVirtuelle.png" alt="" style="width:100%;height:100%;object-fit:cover"></div>
-                                <h3>Installation d'une machine virtuelle</h3>
-                            <p>
-                                L'objectif de ce projet était d'installer une machine virtuelle Linux
-                                et de comprendre le bon fonctionnement d'Oracle VM VirtualBox.
-                            </p>
-                            <button class="btn btn-more" onclick="openModal('projet2',
-                                                                   'Installation d\'une machine virtuelle',
-                                                                   'images/machineVirtuelle.png',
-                                                                   'L\'objectif de ce projet était d\'installer une machine virtuelle Linux et de comprendre le bon fonctionnement d\'Oracle VM VirtualBox, ainsi que les différents paramètres et documents requis pour la bonne configuration de la VM. Ce projet visait aussi à nous faire comprendre les éléments essentiels à l\'installation correcte de Linux, pour pouvoir ensuite reproduire l\'environnement chez nous et ainsi avoir accès à un système Linux personnel à domicile.', document.getElementById('projet2').dataset.details)">
-                                                                   En savoir plus
-                            </button>
-                        </article>
-
-                        <article id="projet1" class="css_Article projet" data-details="<strong>Compétences techniques et savoir-faire</strong><ul><li>Java / IJava (conception orientée objet)</li><li>Interface graphique et gestion d'images/événements</li><li>Maquettage et itérations visuelles</li></ul><strong>Mes points forts</strong><ul><li>Travail en équipe</li><li>Respect des délais</li><li>Renforcement de la logique algorithmique</li></ul><strong>Mes difficultés dans la mise en œuvre du projet</strong><ul><li>Documentation limitée pour IJava</li><li>Configurer IJava en local</li></ul><strong>Mes points à améliorer</strong><ul><li>Mieux répartir les tâches</li><li>Ajouter plus de documentation</li><li>Élargir les tests</li></ul><strong>Conclusion</strong><p>Projet globalement réussi : jeu fonctionnel et pédagogique, expérience formatrice sur Java et conception de jeux.</p><p><strong>Lien GITHUB</strong><a href='https://github.com/Antique06/JeuLudoEducatif'>https://github.com/Antique06/JeuLudoEducatif</a></p>">
-                            <div class="thumb"><img src="images/jeuLudo.png" alt="" style="width:100%;height:100%;object-fit:cover"></div>
-                            <h3>Jeu ludo-pédagogique</h3>
-                            <p>
-                                L'objectif de ce projet était de réaliser un jeu ludo-pédagogique
-                                en IJava, qui est une version simplifiée de Java.
-                            </p>
-                            <button class="btn btn-more" onclick="openModal('projet1',
-                                                                   'Jeu ludo-pédagogique',
-                                                                   'images/jeuLudo.png',
-                                                                   'L\'objectif de ce projet était de réaliser un jeu ludo-pédagogique en IJava, qui est une version simplifiée de Java. Ce jeu était destiné au public du primaire. Il fallait pour cela réfléchir à l\'idée du jeu, son principe, son fonctionnement, ainsi que comment on pourrait rendre ce jeu attractif pour le public visé. Pour cela, nous avons commencé par réaliser le côté fonctionnel du jeu, puis nous sommes passés à l\'aspect visuel avec les actions possibles que nous avons décidé d\'ajouter. Le jeu que nous avons choisi de faire est un jeu où les deux joueurs jouent chacun leur tour et choisissent une action facile ou difficile, puis répondent à une question qui doit être réussie pour que l\'action s\'effectue.', document.getElementById('projet1').dataset.details)">
-                                                                   En savoir plus
-                            </button>
+                        <article id="parcours-bac" class="timeline-item">
+                            <div class="timeline-dot" aria-hidden="true"></div>
+                            <div class="card parcours-card">
+                                <div class="parcours-media">
+                                    <img src="images/LyceeRaymondQueneau.jpg" alt="Lycée Raymond Queneau" decoding="async" />
+                                </div>
+                                <div class="parcours-body">
+                                    <div class="parcours-meta">
+                                        <span class="chip">Lycée</span>
+                                        <span class="meta-date">Mention Bien</span>
+                                    </div>
+                                    <h3>Baccalauréat Général</h3>
+                                    <ul class="clean-list">
+                                        <li>Spécialité Mathématiques</li>
+                                        <li>Spécialité Numérique et Sciences Informatiques</li>
+                                        <li>Option Mathématiques Expertes</li>
+                                    </ul>
+                                </div>
+                            </div>
                         </article>
                     </div>
                 </section>
 
-                <section id="contact" class="contact">
-                    <div>📬 <strong>Email :</strong> corentin.choc@gmail.com</div>
-                    <div>📞 <strong>Portable :</strong> 06 66 59 15 45</div>
-                    <div><img src="https://img.icons8.com/?size=100&id=2mIgusGquJFz&format=png&color=000000" width="16px" height="16px"> <strong>Discord :</strong> antique06</div>
-                    <div>— <small style="color:var(--muted)">© <span id="year"></span> CHOCRAUX Corentin</small></div>
+                <!-- Compétences -->
+                <section id="competences" class="section reveal">
+                    <div class="section-header">
+                        <span class="section-kicker">02 — Savoir-faire technique</span>
+                        <h2>Compétences</h2>
+                        <p class="section-desc">Cliquez sur un projet lié pour y accéder directement.</p>
+                    </div>
+
+                    <div class="skills-grid">
+                        <article class="card skill-card" data-tone="amber">
+                            <div class="skill-top">
+                                <div class="skill-icon" aria-hidden="true">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M17 8h1a4 4 0 1 1 0 8h-1"></path>
+                                        <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"></path>
+                                        <line x1="6" x2="6" y1="2" y2="4"></line>
+                                        <line x1="10" x2="10" y1="2" y2="4"></line>
+                                        <line x1="14" x2="14" y1="2" y2="4"></line>
+                                    </svg>
+                                </div>
+                                <span class="skill-count">4 projets</span>
+                            </div>
+                            <h3>Développement Java</h3>
+                            <p class="skill-sub">POO, JavaFX, FXML, architecture MVC</p>
+                            <div class="skill-links">
+                                <button type="button" class="link-chip" data-target="projet9">Mad Maze (JavaFX)</button>
+                                <button type="button" class="link-chip" data-target="projet8">Jeu Agile</button>
+                                <button type="button" class="link-chip" data-target="projet5">Exploration algorithmique</button>
+                                <button type="button" class="link-chip" data-target="projet1">Jeu ludo-pédagogique</button>
+                            </div>
+                        </article>
+
+                        <article class="card skill-card" data-tone="yellow">
+                            <div class="skill-top">
+                                <div class="skill-icon" aria-hidden="true">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="16 18 22 12 16 6"></polyline>
+                                        <polyline points="8 6 2 12 8 18"></polyline>
+                                    </svg>
+                                </div>
+                                <span class="skill-count">Temps réel</span>
+                            </div>
+                            <h3>JavaScript / TypeScript</h3>
+                            <p class="skill-sub">Node.js, Socket.io, logique client-serveur</p>
+                            <div class="skill-links">
+                                <button type="button" class="link-chip" data-target="projet10">Revolver Reaper</button>
+                            </div>
+                        </article>
+
+                        <article class="card skill-card" data-tone="cyan">
+                            <div class="skill-top">
+                                <div class="skill-icon" aria-hidden="true">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <path d="M2 12h20"></path>
+                                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                                    </svg>
+                                </div>
+                                <span class="skill-count">2 projets</span>
+                            </div>
+                            <h3>HTML / CSS</h3>
+                            <p class="skill-sub">Interfaces web, formulaires, maquettage</p>
+                            <div class="skill-links">
+                                <button type="button" class="link-chip" data-target="projet4">Plateforme de covoiturage</button>
+                                <button type="button" class="link-chip" data-target="projet10">Revolver Reaper</button>
+                            </div>
+                        </article>
+
+                        <article class="card skill-card" data-tone="indigo">
+                            <div class="skill-top">
+                                <div class="skill-icon" aria-hidden="true">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect width="8" height="8" x="3" y="3" rx="2"></rect>
+                                        <path d="M7 11v4a2 2 0 0 0 2 2h4"></path>
+                                        <rect width="8" height="8" x="13" y="13" rx="2"></rect>
+                                    </svg>
+                                </div>
+                                <span class="skill-count">Backend</span>
+                            </div>
+                            <h3>API REST &amp; Git / GitLab</h3>
+                            <p class="skill-sub">Endpoints HTTP, documentation, travail collaboratif</p>
+                            <div class="skill-links">
+                                <button type="button" class="link-chip" data-target="projet11">SAE REST</button>
+                            </div>
+                        </article>
+
+                        <article class="card skill-card" data-tone="blue">
+                            <div class="skill-top">
+                                <div class="skill-icon" aria-hidden="true">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                                        <path d="M3 5v14a9 3 0 0 0 18 0V5"></path>
+                                        <path d="M3 12a9 3 0 0 0 18 0"></path>
+                                    </svg>
+                                </div>
+                                <span class="skill-count">2 projets</span>
+                            </div>
+                            <h3>Bases de données</h3>
+                            <p class="skill-sub">PostgreSQL, Microsoft Access, modélisation &amp; SQL</p>
+                            <div class="skill-links">
+                                <button type="button" class="link-chip" data-target="projet3">Introduction aux BDD</button>
+                                <button type="button" class="link-chip" data-target="projet5">Exploration algorithmique</button>
+                            </div>
+                        </article>
+
+                        <article class="card skill-card" data-tone="emerald">
+                            <div class="skill-top">
+                                <div class="skill-icon" aria-hidden="true">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"></path>
+                                        <path d="M21 3v5h-5"></path>
+                                    </svg>
+                                </div>
+                                <span class="skill-count">Scrum</span>
+                            </div>
+                            <h3>Méthode Agile</h3>
+                            <p class="skill-sub">Sprints, rétrospectives, rôle de Scrum Master</p>
+                            <div class="skill-links">
+                                <button type="button" class="link-chip" data-target="projet8">Jeu basé sur la méthode Agile</button>
+                            </div>
+                        </article>
+
+                        <article class="card skill-card" data-tone="slate">
+                            <div class="skill-top">
+                                <div class="skill-icon" aria-hidden="true">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect width="20" height="8" x="2" y="2" rx="2" ry="2"></rect>
+                                        <rect width="20" height="8" x="2" y="14" rx="2" ry="2"></rect>
+                                        <line x1="6" x2="6.01" y1="6" y2="6"></line>
+                                        <line x1="6" x2="6.01" y1="18" y2="18"></line>
+                                    </svg>
+                                </div>
+                                <span class="skill-count">Système</span>
+                            </div>
+                            <h3>Réseaux &amp; Virtualisation</h3>
+                            <p class="skill-sub">Oracle VM VirtualBox, Linux, installation &amp; config</p>
+                            <div class="skill-links">
+                                <button type="button" class="link-chip" data-target="projet2">Machine virtuelle Linux</button>
+                            </div>
+                        </article>
+
+                        <article class="card skill-card" data-tone="rose">
+                            <div class="skill-top">
+                                <div class="skill-icon" aria-hidden="true">
+                                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                                        <path d="M2 17l10 5 10-5"></path>
+                                        <path d="M2 12l10 5 10-5"></path>
+                                    </svg>
+                                </div>
+                                <span class="skill-count">Stage</span>
+                            </div>
+                            <h3>Bases de Uniface</h3>
+                            <p class="skill-sub">Découverte en contexte professionnel</p>
+                            <div class="skill-links">
+                                <button type="button" class="link-chip" data-target="parcours-proges">Stage Proges Plus</button>
+                            </div>
+                        </article>
+                    </div>
                 </section>
+
+                <!-- Projets -->
+                <section id="travaux" class="section reveal">
+                    <div class="section-header section-header-row">
+                        <div>
+                            <span class="section-kicker">03 — Portfolio</span>
+                            <h2>Projets récents</h2>
+                        </div>
+                        <div class="filter-bar" role="tablist" aria-label="Filtrer les projets par catégorie">
+                            <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-filter="all">Tous <span class="filter-count" id="count-all">11</span></button>
+                            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="java">Java / JavaFX</button>
+                            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="web">Web / API</button>
+                            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="data-sys">BDD &amp; Système</button>
+                            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="gestion">Équipe &amp; Gestion</button>
+                        </div>
+                    </div>
+
+                    <div class="projects-grid" id="projectsGrid" aria-live="polite">
+                        <!-- Injecté dynamiquement par js/main.js pour éviter la duplication et garantir l'exactitude -->
+                    </div>
+                </section>
+
+                <!-- Contact -->
+                <section id="contact" class="section reveal">
+                    <div class="section-header">
+                        <span class="section-kicker">04 — Restons en contact</span>
+                        <h2>Contact</h2>
+                        <p class="section-desc">N'hésitez pas à me contacter par e-mail, téléphone ou Discord pour échanger autour d'un projet ou d'une opportunité.</p>
+                    </div>
+
+                    <div class="contact-grid">
+                        <div class="card contact-card">
+                            <div class="contact-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                                </svg>
+                            </div>
+                            <div class="contact-info">
+                                <span class="contact-label">Email</span>
+                                <a href="mailto:corentin.choc@gmail.com" class="contact-value">corentin.choc@gmail.com</a>
+                            </div>
+                            <button type="button" class="icon-btn copy-trigger" data-copy="corentin.choc@gmail.com" data-label="Email copié" aria-label="Copier l'adresse email">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                                    <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                                </svg>
+                            </button>
+                        </div>
+
+                        <div class="card contact-card">
+                            <div class="contact-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                            </div>
+                            <div class="contact-info">
+                                <span class="contact-label">Portable</span>
+                                <a href="tel:+33666591545" class="contact-value">06 66 59 15 45</a>
+                            </div>
+                            <button type="button" class="icon-btn copy-trigger" data-copy="06 66 59 15 45" data-label="Numéro copié" aria-label="Copier le numéro de téléphone">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                                    <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                                </svg>
+                            </button>
+                        </div>
+
+                        <div class="card contact-card">
+                            <div class="contact-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-info">
+                                <span class="contact-label">Discord</span>
+                                <span class="contact-value">antique06</span>
+                            </div>
+                            <button type="button" class="icon-btn copy-trigger" data-copy="antique06" data-label="Pseudo Discord copié" aria-label="Copier le pseudo Discord">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                                    <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                                </svg>
+                            </button>
+                        </div>
+
+                        <a class="card contact-card contact-card-link" href="https://github.com/Antique06" target="_blank" rel="noopener noreferrer">
+                            <div class="contact-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+                                </svg>
+                            </div>
+                            <div class="contact-info">
+                                <span class="contact-label">GitHub</span>
+                                <span class="contact-value">@Antique06</span>
+                            </div>
+                            <span class="icon-btn" aria-hidden="true">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M7 17 17 7"></path>
+                                    <path d="M7 7h10v10"></path>
+                                </svg>
+                            </span>
+                        </a>
+                    </div>
+                </section>
+
+                <footer class="footer">
+                    <p>© <span id="year"></span> CHOCRAUX Corentin — Développeur Junior • Lille</p>
+                    <a href="#a-propos" class="footer-top">Haut de page ↑</a>
+                </footer>
             </main>
         </div>
 
-        <div id="modal" class="modal">
-            <div class="modal-content">
-                <span class="modal-close" onclick="closeModal()">&times;</span>
-                <div class="modal-header">
-                    <img id="modalImage" src="" alt="" class="modal-image">
+        <!-- Modale de détail de projet -->
+        <div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+            <div class="modal-backdrop" data-close-modal></div>
+            <div class="modal-dialog" role="document">
+                <button type="button" class="modal-close" data-close-modal aria-label="Fermer la fenêtre">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="18" x2="6" y1="6" y2="18"></line>
+                        <line x1="6" x2="18" y1="6" y2="18"></line>
+                    </svg>
+                </button>
+
+                <div class="modal-header" id="modalHeader">
+                    <img id="modalImage" src="" alt="" class="modal-image" />
                 </div>
+
                 <div class="modal-body">
+                    <div class="modal-meta">
+                        <span class="chip chip-accent" id="modalCategory"></span>
+                        <div class="tags-row" id="modalTags"></div>
+                    </div>
+
                     <h2 id="modalTitle"></h2>
                     <p id="modalDescription" class="modal-description"></p>
-                    <div id="modalDetails" class="modal-details"></div>
+
+                    <div id="modalDetails" class="modal-details-grid"></div>
+
+                    <div id="modalConclusion" class="modal-conclusion"></div>
+
+                    <div class="modal-footer-bar">
+                        <div id="modalLinkContainer"></div>
+                        <div class="modal-nav-arrows">
+                            <button type="button" class="btn-nav" id="modalPrev" aria-label="Projet précédent">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="15 18 9 12 15 6"></polyline>
+                                </svg>
+                                <span>Précédent</span>
+                            </button>
+                            <button type="button" class="btn-nav" id="modalNext" aria-label="Projet suivant">
+                                <span>Suivant</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="9 18 15 12 9 6"></polyline>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
 
-        <script>
-            document.getElementById('year').textContent = new Date().getFullYear();
+        <!-- Bouton retour en haut -->
+        <button type="button" id="backToTop" class="back-to-top" aria-label="Revenir en haut de la page">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="18 15 12 9 6 15"></polyline>
+            </svg>
+        </button>
 
-            function scrollToSection(id){
-                const el = document.getElementById(id);
-                if(el) el.scrollIntoView({behavior:'smooth', block:'start'});
-            }
-            function telechargerCV() {
-                window.open('https://drive.google.com/file/d/1hFmcAXdnyfZaTOOTJbugLpVO9QWDTTd_/view?usp=sharing', '_blank');
-            }
+        <!-- Toast notification -->
+        <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-            function openModal(projectId, title, image, description, details) {
-                const modal = document.getElementById('modal');
-                document.getElementById('modalTitle').textContent = title;
-                document.getElementById('modalImage').src = image;
-                document.getElementById('modalDescription').textContent = description;
-                    const detailsEl = document.getElementById('modalDetails');
-                    if (typeof details === 'string' && /&lt;/.test(details)) {
-                        const tmp = document.createElement('div');
-                        const decoded = tmp.textContent || tmp.innerText || '';
-                        detailsEl.innerHTML = decoded;
-                    } else if (typeof details === 'string' && /<[^>]+>/.test(details)) {
-                        detailsEl.innerHTML = details;
-                } else {
-                    const paragraphs = String(details || '')
-                        .split(/\n\s*\n/)
-                        .map(p => '<p>' + p.replace(/\n/g, '<br>') + '</p>')
-                        .join('');
-                    detailsEl.innerHTML = paragraphs;
-                }
-                modal.style.display = 'block';
-                document.body.style.overflow = 'hidden';
-            }
-
-            function closeModal() {
-                const modal = document.getElementById('modal');
-                modal.style.display = 'none';
-                document.body.style.overflow = 'auto';
-            }
-
-            window.onclick = function(event) {
-                const modal = document.getElementById('modal');
-                if (event.target == modal) {
-                    closeModal();
-                }
-            }
-        </script>
+        <script src="js/main.js" defer></script>
     </body>
 </html>
